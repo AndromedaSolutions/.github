@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#fbeccb"/>
+      <stop offset="1" stop-color="#e9c98f"/>
+    </radialGradient>
+    <linearGradient id="rack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b6472"/>
+      <stop offset="1" stop-color="#3e4552"/>
+    </linearGradient>
+    <radialGradient id="head" cx="45%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#5fd36b"/>
+      <stop offset="1" stop-color="#239a3a"/>
+    </radialGradient>
+  </defs>
+
+  <!-- fondo retro con rayos (el mismo de la familia) -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g fill="#f3d9a6" opacity=".8">
+    <path d="M512 470 L380 0 L644 0 Z"/>
+    <path d="M512 470 L1024 120 L1024 380 Z"/>
+    <path d="M512 470 L1024 700 L1024 960 Z"/>
+    <path d="M512 470 L0 120 L0 380 Z"/>
+    <path d="M512 470 L0 700 L0 960 Z"/>
+  </g>
+
+  <!-- sombra en el suelo -->
+  <ellipse cx="512" cy="900" rx="330" ry="40" fill="#4a230b" opacity=".25"/>
+
+  <!-- rack de servidores -->
+  <g stroke="#4a230b" stroke-width="18" stroke-linejoin="round">
+    <rect x="392" y="440" width="240" height="440" rx="22" fill="url(#rack)"/>
+  </g>
+  <g fill="#2a2f38" stroke="#4a230b" stroke-width="8">
+    <rect x="420" y="476" width="184" height="64" rx="8"/>
+    <rect x="420" y="560" width="184" height="64" rx="8"/>
+    <rect x="420" y="644" width="184" height="64" rx="8"/>
+    <rect x="420" y="728" width="184" height="64" rx="8"/>
+  </g>
+  <g fill="#7cff6b">
+    <circle cx="448" cy="508" r="10"/><circle cx="478" cy="508" r="10"/>
+    <circle cx="448" cy="592" r="10"/><circle cx="478" cy="592" r="10" fill="#ffd23a"/>
+    <circle cx="448" cy="676" r="10"/><circle cx="448" cy="760" r="10"/>
+  </g>
+
+  <!-- la pitón enrollada: contorno, cuerpo, tripa -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path id="coil" d="M210 850 C 260 900 700 900 760 830 C 810 770 720 730 512 750 C 300 770 210 720 250 650 C 290 590 700 620 770 560 C 830 510 760 450 640 440 C 560 434 520 420 512 360"
+          stroke="#4a230b" stroke-width="118"/>
+    <path d="M210 850 C 260 900 700 900 760 830 C 810 770 720 730 512 750 C 300 770 210 720 250 650 C 290 590 700 620 770 560 C 830 510 760 450 640 440 C 560 434 520 420 512 360"
+          stroke="#2fb34a" stroke-width="80"/>
+    <path d="M210 850 C 260 900 700 900 760 830 C 810 770 720 730 512 750 C 300 770 210 720 250 650 C 290 590 700 620 770 560 C 830 510 760 450 640 440 C 560 434 520 420 512 360"
+          stroke="#b8f08a" stroke-width="22" stroke-dasharray="26 22" opacity=".9"/>
+  </g>
+
+  <!-- cabeza -->
+  <ellipse cx="512" cy="290" rx="210" ry="160" fill="url(#head)" stroke="#4a230b" stroke-width="22"/>
+  <path d="M370 230 C 390 190 430 168 470 162" fill="none" stroke="#a6f0a0" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+
+  <!-- gorra de repartidor -->
+  <g stroke="#4a230b" stroke-width="16" stroke-linejoin="round">
+    <path d="M372 182 C 372 70 652 70 652 182 Z" fill="#e8483a"/>
+    <path d="M600 180 Q 700 170 740 200 Q 700 214 600 206 Z" fill="#c62a22"/>
+    <rect x="482" y="104" width="60" height="44" rx="10" fill="#ffd23a"/>
+  </g>
+  <path d="M500 126 L 524 126 M 512 114 L 512 138" stroke="#4a230b" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- ojos "pie-eyed" -->
+  <ellipse cx="456" cy="270" rx="36" ry="54" fill="#fff" stroke="#4a230b" stroke-width="10"/>
+  <ellipse cx="568" cy="270" rx="36" ry="54" fill="#fff" stroke="#4a230b" stroke-width="10"/>
+  <ellipse cx="462" cy="282" rx="22" ry="35" fill="#1d0c03"/>
+  <ellipse cx="574" cy="282" rx="22" ry="35" fill="#1d0c03"/>
+  <path d="M462 282 L 477 252 L 485 267 Z" fill="#fff"/>
+  <path d="M574 282 L 589 252 L 597 267 Z" fill="#fff"/>
+
+  <!-- mofletes -->
+  <ellipse cx="386" cy="350" rx="32" ry="18" fill="#e8483a" opacity=".4"/>
+  <ellipse cx="638" cy="350" rx="32" ry="18" fill="#e8483a" opacity=".4"/>
+
+  <!-- sonrisa con lengua bífida -->
+  <path d="M440 352 Q 512 410 584 352" fill="none" stroke="#4a230b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M512 382 L 512 418 L 498 436 M 512 418 L 526 436" fill="none" stroke="#e8483a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- guante saludando (estilo de la familia) -->
+  <path d="M705 330 C 780 320 820 270 830 200" fill="none" stroke="#4a230b" stroke-width="22" stroke-linecap="round"/>
+  <g stroke="#4a230b" stroke-width="11" stroke-linejoin="round" fill="#fff">
+    <g transform="translate(680 -110) rotate(15 165 300)">
+      <rect x="118" y="196" width="30" height="80" rx="15"/>
+      <rect x="150" y="180" width="30" height="96" rx="15"/>
+      <rect x="182" y="190" width="30" height="86" rx="15"/>
+      <rect x="70" y="252" width="62" height="30" rx="15" transform="rotate(35 110 267)"/>
+      <rect x="112" y="244" width="104" height="80" rx="34"/>
+      <rect x="126" y="318" width="76" height="34" rx="14"/>
+    </g>
+  </g>
+</svg>

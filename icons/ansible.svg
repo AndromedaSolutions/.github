@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#fbeccb"/>
+      <stop offset="1" stop-color="#e9c98f"/>
+    </radialGradient>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="0" y1="180" x2="0" y2="900">
+      <stop offset="0" stop-color="#f0564a"/>
+      <stop offset="1" stop-color="#c62a22"/>
+    </linearGradient>
+    <linearGradient id="hat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#f5b800"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fondo retro con rayos (el mismo de la familia) -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g fill="#f3d9a6" opacity=".8">
+    <path d="M512 470 L380 0 L644 0 Z"/>
+    <path d="M512 470 L1024 120 L1024 380 Z"/>
+    <path d="M512 470 L1024 700 L1024 960 Z"/>
+    <path d="M512 470 L0 120 L0 380 Z"/>
+    <path d="M512 470 L0 700 L0 960 Z"/>
+  </g>
+
+  <!-- zapatos -->
+  <ellipse cx="450" cy="880" rx="120" ry="42" fill="#4a230b"/>
+  <ellipse cx="760" cy="880" rx="100" ry="40" fill="#4a230b"/>
+
+  <!-- brazo izquierdo levantando la llave -->
+  <path d="M320 640 C 230 610 170 520 180 400" fill="none" stroke="#4a230b" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- la "a" de dos pisos: gancho + palo como un trazo de fuente, cuenco abajo.
+       Contorno de la union primero, relleno encima. -->
+  <g fill="none" stroke="#4a230b" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 360 C 360 210 750 200 750 400 L 750 830" stroke-width="194"/>
+  </g>
+  <ellipse cx="520" cy="660" rx="215" ry="180" fill="#4a230b" stroke="#4a230b" stroke-width="44"/>
+  <path d="M330 360 C 360 210 750 200 750 400 L 750 830" fill="none" stroke="url(#body)" stroke-width="150" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="520" cy="660" rx="215" ry="180" fill="url(#body)"/>
+  <!-- la union cuenco-palo sin costura -->
+  <rect x="676" y="520" width="148" height="300" fill="url(#body)"/>
+  <!-- brillos -->
+  <path d="M380 330 C 410 270 480 250 540 248" fill="none" stroke="#ff9d8f" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+  <path d="M360 600 C 380 540 420 510 460 500" fill="none" stroke="#ff9d8f" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+
+  <!-- casco de obra, ladeado encima del gancho -->
+  <g transform="rotate(-8 560 230)">
+    <g stroke="#4a230b" stroke-width="16" stroke-linejoin="round">
+      <path d="M420 230 C 420 90 720 90 720 230 Z" fill="url(#hat)"/>
+      <path d="M380 232 Q 570 268 760 232 Q 760 258 730 262 Q 570 290 410 262 Q 380 258 380 232 Z" fill="#f5b800"/>
+      <rect x="552" y="104" width="36" height="128" rx="14" fill="#ffd23a"/>
+    </g>
+    <path d="M465 205 C 470 160 500 135 530 130" fill="none" stroke="#fff6c4" stroke-width="14" stroke-linecap="round" opacity=".9"/>
+  </g>
+
+  <!-- llave inglesa en la mano izquierda -->
+  <g stroke="#4a230b" stroke-width="12" stroke-linejoin="round" transform="translate(5 30) rotate(-20 175 250)">
+    <rect x="160" y="110" width="34" height="200" rx="14" fill="#c9ced6"/>
+    <path d="M128 70 Q 130 130 177 132 Q 224 130 226 70 L 200 70 L 200 100 Q 177 112 154 100 L 154 70 Z" fill="#c9ced6"/>
+  </g>
+  <g stroke="#4a230b" stroke-width="11" stroke-linejoin="round" fill="#fff" transform="translate(5 30)">
+    <rect x="132" y="250" width="100" height="84" rx="34"/>
+    <rect x="140" y="250" width="84" height="22" rx="11"/>
+    <rect x="146" y="328" width="72" height="32" rx="13"/>
+  </g>
+
+  <!-- brazo derecho en jarra, desde el palo -->
+  <path d="M822 600 C 910 600 920 690 846 724" fill="none" stroke="#4a230b" stroke-width="22" stroke-linecap="round"/>
+  <ellipse cx="834" cy="728" rx="38" ry="30" fill="#fff" stroke="#4a230b" stroke-width="11"/>
+
+  <g transform="translate(78 60)">
+  <!-- cejas -->
+  <path d="M350 478 Q 382 456 414 472" fill="none" stroke="#4a230b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M470 472 Q 502 456 534 478" fill="none" stroke="#4a230b" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- ojos "pie-eyed" -->
+  <ellipse cx="386" cy="556" rx="38" ry="58" fill="#fff" stroke="#4a230b" stroke-width="10"/>
+  <ellipse cx="498" cy="556" rx="38" ry="58" fill="#fff" stroke="#4a230b" stroke-width="10"/>
+  <ellipse cx="392" cy="568" rx="24" ry="38" fill="#1d0c03"/>
+  <ellipse cx="504" cy="568" rx="24" ry="38" fill="#1d0c03"/>
+  <path d="M392 568 L 408 536 L 416 552 Z" fill="#fff"/>
+  <path d="M504 568 L 520 536 L 528 552 Z" fill="#fff"/>
+
+  <!-- mofletes -->
+  <ellipse cx="318" cy="660" rx="34" ry="20" fill="#ffb3a8" opacity=".6"/>
+  <ellipse cx="566" cy="660" rx="34" ry="20" fill="#ffb3a8" opacity=".6"/>
+
+  <!-- sonrisa abierta -->
+  <path d="M360 644 Q 442 756 524 644 Q 442 676 360 644 Z" fill="#5a1a0a" stroke="#4a230b" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M400 696 Q 442 676 484 696 Q 442 724 400 696 Z" fill="#ff8a8a"/>
+  <path d="M382 656 Q 442 672 502 656 L 496 668 Q 442 682 388 668 Z" fill="#fff"/>
+  </g>
+</svg>
