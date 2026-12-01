@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#fbeccb"/>
+      <stop offset="1" stop-color="#e9c98f"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa23a"/>
+      <stop offset="1" stop-color="#f0761c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fondo retro con rayos -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g fill="#f3d9a6" opacity=".8">
+    <path d="M512 470 L380 0 L644 0 Z"/>
+    <path d="M512 470 L1024 120 L1024 380 Z"/>
+    <path d="M512 470 L1024 700 L1024 960 Z"/>
+    <path d="M512 470 L0 120 L0 380 Z"/>
+    <path d="M512 470 L0 700 L0 960 Z"/>
+  </g>
+
+
+  <defs>
+    <linearGradient id="steel" gradientUnits="userSpaceOnUse" x1="0" y1="260" x2="0" y2="840">
+      <stop offset="0" stop-color="#5aa0e6"/><stop offset="1" stop-color="#2463b5"/>
+    </linearGradient>
+  </defs>
+  <!-- zapatos -->
+  <ellipse cx="350" cy="880" rx="110" ry="40" fill="#4a230b"/>
+  <ellipse cx="674" cy="880" rx="110" ry="40" fill="#4a230b"/>
+  <rect x="320" y="800" width="60" height="70" fill="#4a230b"/>
+  <rect x="644" y="800" width="60" height="70" fill="#4a230b"/>
+  <!-- brazo saludando -->
+  <path d="M250 560 C 170 540 140 450 160 360" fill="none" stroke="#4a230b" stroke-width="22" stroke-linecap="round"/>
+  <!-- cuerpo -->
+  <rect x="240" y="250" width="544" height="580" rx="70" fill="url(#steel)" stroke="#4a230b" stroke-width="22"/>
+  <path d="M290 330 C 300 295 330 280 370 276" fill="none" stroke="#a9d3ff" stroke-width="16" stroke-linecap="round"/>
+  <!-- puerta -->
+  <rect x="292" y="300" width="440" height="480" rx="40" fill="#3f86d4" stroke="#4a230b" stroke-width="12"/>
+  <!-- bisagras -->
+  <rect x="270" y="360" width="34" height="70" rx="10" fill="#c9ced6" stroke="#4a230b" stroke-width="10"/>
+  <rect x="270" y="650" width="34" height="70" rx="10" fill="#c9ced6" stroke="#4a230b" stroke-width="10"/>
+  <!-- rueda de la combinacion, abajo -->
+  <circle cx="512" cy="680" r="66" fill="#c9ced6" stroke="#4a230b" stroke-width="12"/>
+  <circle cx="512" cy="680" r="20" fill="#4a230b"/>
+  <g stroke="#4a230b" stroke-width="8" stroke-linecap="round">
+    <line x1="512" y1="622" x2="512" y2="640"/><line x1="570" y1="680" x2="552" y2="680"/>
+    <line x1="512" y1="738" x2="512" y2="720"/><line x1="454" y1="680" x2="472" y2="680"/>
+  </g>
+  <!-- tirador -->
+  <rect x="660" y="600" width="34" height="150" rx="14" fill="#c9ced6" stroke="#4a230b" stroke-width="10"/>
+
+  <ellipse cx="456" cy="420" rx="38" ry="56" fill="#fff" stroke="#4a230b" stroke-width="10"/>
+  <ellipse cx="568" cy="420" rx="38" ry="56" fill="#fff" stroke="#4a230b" stroke-width="10"/>
+  <ellipse cx="462" cy="432" rx="24" ry="37" fill="#1d0c03"/>
+  <ellipse cx="574" cy="432" rx="24" ry="37" fill="#1d0c03"/>
+  <path d="M462 432 L 478 400 L 486 416 Z" fill="#fff"/>
+  <path d="M574 432 L 590 400 L 598 416 Z" fill="#fff"/>
+  <path d="M412 346 Q 444 324 476 340" fill="none" stroke="#4a230b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M548 340 Q 580 324 612 346" fill="none" stroke="#4a230b" stroke-width="12" stroke-linecap="round"/>
+
+  <ellipse cx="380" cy="500" rx="34" ry="20" fill="#ff8a8a" opacity=".5"/>
+  <ellipse cx="644" cy="500" rx="34" ry="20" fill="#ff8a8a" opacity=".5"/>
+
+  <path d="M430 500 Q 512 612 594 500 Q 512 532 430 500 Z" fill="#5a1a0a" stroke="#4a230b" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M470 552 Q 512 532 554 552 Q 512 580 470 552 Z" fill="#ff8a8a"/>
+  <path d="M452 512 Q 512 528 572 512 L 566 524 Q 512 538 458 524 Z" fill="#fff"/>
+
+  <!-- brazo derecho sujetando una llave -->
+  <path d="M784 560 C 860 560 880 500 860 440" fill="none" stroke="#4a230b" stroke-width="22" stroke-linecap="round"/>
+  <g stroke="#4a230b" stroke-width="12" stroke-linejoin="round">
+    <circle cx="870" cy="300" r="40" fill="#ffd23a"/>
+    <circle cx="870" cy="300" r="14" fill="#f3d9a6"/>
+    <rect x="858" y="336" width="24" height="96" fill="#ffd23a"/>
+    <rect x="880" y="396" width="30" height="16" fill="#ffd23a"/>
+    <rect x="880" y="418" width="22" height="14" fill="#ffd23a"/>
+  </g>
+  <ellipse cx="866" cy="440" rx="40" ry="32" fill="#fff" stroke="#4a230b" stroke-width="11"/>
+
+  <g stroke="#4a230b" stroke-width="11" stroke-linejoin="round" fill="#fff" transform="translate(-5 0)">
+    <g transform="rotate(-15 165 300)">
+      <rect x="118" y="196" width="30" height="80" rx="15"/>
+      <rect x="150" y="180" width="30" height="96" rx="15"/>
+      <rect x="182" y="190" width="30" height="86" rx="15"/>
+      <rect x="196" y="252" width="62" height="30" rx="15" transform="rotate(-35 210 267)"/>
+      <rect x="112" y="244" width="104" height="80" rx="34"/>
+      <rect x="126" y="318" width="76" height="34" rx="14"/>
+    </g>
+  </g>
+</svg>

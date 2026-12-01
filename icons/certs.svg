@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#fbeccb"/>
+      <stop offset="1" stop-color="#e9c98f"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffa23a"/>
+      <stop offset="1" stop-color="#f0761c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fondo retro con rayos -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <g fill="#f3d9a6" opacity=".8">
+    <path d="M512 470 L380 0 L644 0 Z"/>
+    <path d="M512 470 L1024 120 L1024 380 Z"/>
+    <path d="M512 470 L1024 700 L1024 960 Z"/>
+    <path d="M512 470 L0 120 L0 380 Z"/>
+    <path d="M512 470 L0 700 L0 960 Z"/>
+  </g>
+
+
+  <defs>
+    <linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="0" y1="220" x2="0" y2="820">
+      <stop offset="0" stop-color="#fff6d8"/><stop offset="1" stop-color="#f2d68a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#e0a100"/>
+    </linearGradient>
+  </defs>
+  <!-- zapatos -->
+  <ellipse cx="380" cy="886" rx="105" ry="38" fill="#4a230b"/>
+  <ellipse cx="644" cy="886" rx="105" ry="38" fill="#4a230b"/>
+  <path d="M380 800 L 380 870 M 644 800 L 644 870" stroke="#4a230b" stroke-width="22" stroke-linecap="round"/>
+  <!-- brazo saludando -->
+  <path d="M270 520 C 190 500 150 430 165 350" fill="none" stroke="#4a230b" stroke-width="22" stroke-linecap="round"/>
+  <!-- hoja -->
+  <path d="M270 250 L 754 250 L 754 790 L 270 790 Z" fill="url(#paper)" stroke="#4a230b" stroke-width="20" stroke-linejoin="round"/>
+  <!-- rollos arriba y abajo -->
+  <g stroke="#4a230b" stroke-width="18" stroke-linejoin="round">
+    <rect x="230" y="200" width="564" height="90" rx="45" fill="#f7e2a4"/>
+    <rect x="230" y="760" width="564" height="90" rx="45" fill="#f7e2a4"/>
+    <circle cx="250" cy="245" r="30" fill="#e9c477"/>
+    <circle cx="774" cy="245" r="30" fill="#e9c477"/>
+    <circle cx="250" cy="805" r="30" fill="#e9c477"/>
+    <circle cx="774" cy="805" r="30" fill="#e9c477"/>
+  </g>
+  <!-- lineas de texto -->
+  <g stroke="#d9b56a" stroke-width="12" stroke-linecap="round">
+    <line x1="330" y1="610" x2="560" y2="610"/>
+    <line x1="330" y1="650" x2="520" y2="650"/>
+    <line x1="330" y1="690" x2="480" y2="690"/>
+  </g>
+
+  <ellipse cx="456" cy="400" rx="38" ry="56" fill="#fff" stroke="#4a230b" stroke-width="10"/>
+  <ellipse cx="568" cy="400" rx="38" ry="56" fill="#fff" stroke="#4a230b" stroke-width="10"/>
+  <ellipse cx="462" cy="412" rx="24" ry="37" fill="#1d0c03"/>
+  <ellipse cx="574" cy="412" rx="24" ry="37" fill="#1d0c03"/>
+  <path d="M462 412 L 478 380 L 486 396 Z" fill="#fff"/>
+  <path d="M574 412 L 590 380 L 598 396 Z" fill="#fff"/>
+  <path d="M412 326 Q 444 304 476 320" fill="none" stroke="#4a230b" stroke-width="12" stroke-linecap="round"/>
+  <path d="M548 320 Q 580 304 612 326" fill="none" stroke="#4a230b" stroke-width="12" stroke-linecap="round"/>
+
+  <ellipse cx="370" cy="480" rx="34" ry="20" fill="#e8483a" opacity=".35"/>
+  <ellipse cx="654" cy="480" rx="34" ry="20" fill="#e8483a" opacity=".35"/>
+
+  <path d="M430 476 Q 512 588 594 476 Q 512 508 430 476 Z" fill="#5a1a0a" stroke="#4a230b" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M470 528 Q 512 508 554 528 Q 512 556 470 528 Z" fill="#ff8a8a"/>
+  <path d="M452 488 Q 512 504 572 488 L 566 500 Q 512 514 458 500 Z" fill="#fff"/>
+
+  <!-- sello de lacre con cintas -->
+  <g stroke="#4a230b" stroke-width="12" stroke-linejoin="round">
+    <path d="M630 700 L 600 830 L 640 805 L 668 840 L 680 712 Z" fill="#c62a22"/>
+    <path d="M680 700 L 720 820 L 744 786 L 784 800 L 730 690 Z" fill="#e8483a"/>
+    <path d="M670 590 l 22 14 l 26 -4 l 8 25 l 22 14 l -10 24 l 10 24 l -22 14 l -8 25 l -26 -4 l -22 14 l -22 -14 l -26 4 l -8 -25 l -22 -14 l 10 -24 l -10 -24 l 22 -14 l 8 -25 l 26 4 Z" fill="#e8483a"/>
+    <circle cx="670" cy="657" r="40" fill="#c62a22"/>
+  </g>
+  <path d="M652 657 L 666 673 L 692 640" fill="none" stroke="#ffd59a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- brazo derecho sujetando un candado -->
+  <path d="M754 470 C 840 470 870 400 850 330" fill="none" stroke="#4a230b" stroke-width="22" stroke-linecap="round"/>
+  <g stroke="#4a230b" stroke-width="12" stroke-linejoin="round">
+    <path d="M820 230 L 820 190 C 820 130 900 130 900 190 L 900 230" fill="none" stroke="#4a230b" stroke-width="34"/>
+    <path d="M820 230 L 820 190 C 820 130 900 130 900 190 L 900 230" fill="none" stroke="#c9ced6" stroke-width="14"/>
+    <rect x="790" y="220" width="140" height="110" rx="22" fill="url(#gold)"/>
+    <circle cx="860" cy="265" r="14" fill="#4a230b"/>
+    <rect x="853" y="268" width="14" height="34" rx="6" fill="#4a230b" stroke-width="0"/>
+  </g>
+  <ellipse cx="850" cy="340" rx="40" ry="32" fill="#fff" stroke="#4a230b" stroke-width="11"/>
+
+  <g stroke="#4a230b" stroke-width="11" stroke-linejoin="round" fill="#fff" transform="translate(0 -10)">
+    <g transform="rotate(-15 165 300)">
+      <rect x="118" y="196" width="30" height="80" rx="15"/>
+      <rect x="150" y="180" width="30" height="96" rx="15"/>
+      <rect x="182" y="190" width="30" height="86" rx="15"/>
+      <rect x="196" y="252" width="62" height="30" rx="15" transform="rotate(-35 210 267)"/>
+      <rect x="112" y="244" width="104" height="80" rx="34"/>
+      <rect x="126" y="318" width="76" height="34" rx="14"/>
+    </g>
+  </g>
+</svg>
